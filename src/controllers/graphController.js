@@ -1,0 +1,1 @@
+export default function graphController(req, res) {res.send({'g':'g'})}
